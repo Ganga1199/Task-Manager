@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager with Progress Tracker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Task Manager</h1>
+      <p>Manage your tasks and visualize your progress</p>
+    </header>
+
+    <form id="todo-form">
+      <input type="text" placeholder="Add a new task..." />
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Progress Tracker -->
+    <div class="progress-container">
+      <div class="progress-bar">
+        <span class="progress-label">0%</span>
+      </div>
+    </div>
+
+    <div class="task-controls">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="completed">Completed</button>
+    </div>
+
+    <div class="tasks"></div>
+    <div class="task-counter">0 tasks remaining</div>
+  </div>
+</body>
+</html>
